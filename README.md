@@ -1,4 +1,6 @@
-# サンプルプロジェクト（ESP-IDF v5系 / ESP32-C3）
+# ESP-IDFで作るESP32-C3のIoT機器 サンプル（ESP-IDF v5系 / ESP32-C3・初代ESP32）
+
+Zennの本「Arduinoから一歩先へ ESP-IDFで作るESP32-C3のIoT機器」の章ごとのサンプルです。
 
 章ごとに1つのプロジェクトです。各フォルダで次のようにビルドします。
 
@@ -9,7 +11,7 @@ idf.py menuconfig     # Wi-Fi設定などを入れる
 idf.py build flash monitor
 ```
 
-- `components/` は第4章以降で共通に使う部品です（SHT31の読み取り、Wi-Fi接続）。各プロジェクトは `EXTRA_COMPONENT_DIRS` で読み込むので、`samples` フォルダごとコピーして使ってください。
+- `components/` は第4章以降で共通に使う部品です（SHT31の読み取り、Wi-Fi接続）。各プロジェクトは `EXTRA_COMPONENT_DIRS` で読み込むので、このリポジトリごとクローンして使ってください。
 - 対応機種：ESP32-C3（本文の機種）と初代ESP32。`idf.py set-target esp32c3` か `esp32` で選ぶと、ピンは `components/board/include/board.h` で自動で切り替わります。
 
 | つなぐもの | ESP32-C3 | 初代ESP32 |
