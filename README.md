@@ -81,3 +81,7 @@ esptool.py --chip esp32 -p COM3 erase_region 0x12000 0x3000
 - 第8章：起動後の自己診断でSHT31の読み取りを確かめるため、センサーがないと更新は必ず元の版に戻ります。センサーなしで試すときは、作り物の値の設定をオンにします。
 - 第9章：ウォッチドッグの報告で「Tasks currently running」に出るのは、その瞬間に動いていたタスク（IDLEなど）です。止まったタスクの名前は、その上の「did not reset the watchdog in time」の行に出ます。
 - 第5章：電源を入れ直してすぐつなぐと、Last Will の offline と新しい online が同じ秒に届くことがあります。順番は保証されないので、受け取る側は最後に届いた値で判断します。
+
+## ライセンス
+
+MIT License（LICENSE を参照）。
