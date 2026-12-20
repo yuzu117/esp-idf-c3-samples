@@ -1,0 +1,6 @@
+# Name,      Type, SubType, Offset,  Size
+nvs,         data, nvs,     0x9000,  0x6000
+# 0xf000〜0x10fff は第8章で otadata を置くために空けておく
+phy_init,    data, phy,     0x11000, 0x1000
+factory_nvs, data, nvs,     0x12000, 0x3000
+factory,     app,  factory, 0x20000, 1M

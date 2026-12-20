@@ -1,0 +1,7 @@
+menu "サンプル設定"
+
+    config SETUP_AP_PASSWORD
+        string "設定用アクセスポイントのパスワード（factory_nvsに無いとき、8文字以上）"
+        default "setup1234"
+
+endmenu

@@ -1,0 +1,5 @@
+sdkconfig
+sdkconfig.old
+build/
+main/ca_cert.pem
+*_key.pem

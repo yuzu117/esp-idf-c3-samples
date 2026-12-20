@@ -1,0 +1,4 @@
+key,type,encoding,value
+dev,namespace,,
+serial,data,string,SN-0001
+ap_pass,data,string,k7Qm2xWa

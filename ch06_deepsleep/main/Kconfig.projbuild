@@ -1,0 +1,25 @@
+menu "サンプル設定"
+
+    config WIFI_SSID
+        string "Wi-Fi SSID"
+        default "myssid"
+
+    config WIFI_PASSWORD
+        string "Wi-Fi パスワード"
+        default "mypassword"
+
+    config MQTT_URI
+        string "MQTTブローカーのURI"
+        default "mqtt://192.168.1.10:1883"
+
+    config SLEEP_NORMAL_SEC
+        int "ふだんの眠る間隔（秒）"
+        default 600
+        range 10 86400
+
+    config STARTUP_DELAY_MS
+        int "起動直後の待ち時間（ボタン受付とモニター接続用、製品では0）"
+        default 2000
+        range 0 10000
+
+endmenu

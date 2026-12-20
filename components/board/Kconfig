@@ -1,0 +1,31 @@
+menu "サンプル共通（ボード）"
+
+    config BOARD_SENSOR_DUMMY
+        bool "SHT31がつながっていなくても、作り物の値で動かす"
+        default n
+        help
+            センサーが手元にないときの確認用です。I2Cの準備はそのまま行い、
+            読み取りだけ作り物の値（20℃台・40〜50%）を返します。
+            センサーの読み取りそのもの（CRC、異常値）は確かめられません。
+
+    config BOARD_I2C_CUSTOM_PINS
+        bool "I2CのピンをSDA/SCLの番号で指定する"
+        default n
+        help
+            手元の配線が標準（ESP32はSDA=21/SCL=22、C3はSDA=6/SCL=7）と
+            違うときに使います。Arduinoのスケッチで Wire.begin(SDA, SCL) と
+            書いている番号に合わせてください。
+
+    config BOARD_I2C_SDA_NUM
+        int "SDAのGPIO番号"
+        depends on BOARD_I2C_CUSTOM_PINS
+        default 21 if IDF_TARGET_ESP32
+        default 6
+
+    config BOARD_I2C_SCL_NUM
+        int "SCLのGPIO番号"
+        depends on BOARD_I2C_CUSTOM_PINS
+        default 22 if IDF_TARGET_ESP32
+        default 7
+
+endmenu

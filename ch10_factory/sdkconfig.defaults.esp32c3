@@ -1,0 +1,2 @@
+# 検査はボードのUSB端子（USB Serial/JTAG）で行う。CP2102などのUSBシリアル変換ICでUART0を使うボードでは消す
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y

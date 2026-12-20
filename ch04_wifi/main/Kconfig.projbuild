@@ -1,0 +1,16 @@
+menu "Wi-Fi設定"
+
+    config WIFI_SSID
+        string "SSID"
+        default "myssid"
+
+    config WIFI_PASSWORD
+        string "パスワード"
+        default "mypassword"
+
+    config WIFI_MAX_BACKOFF_SEC
+        int "再接続の最大間隔（秒）"
+        default 60
+        range 1 600
+
+endmenu

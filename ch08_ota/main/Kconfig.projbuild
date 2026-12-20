@@ -1,0 +1,26 @@
+menu "サンプル設定"
+
+    config WIFI_SSID
+        string "Wi-Fi SSID"
+        default "myssid"
+
+    config WIFI_PASSWORD
+        string "Wi-Fi パスワード"
+        default "mypassword"
+
+    config MQTT_URI
+        string "MQTTブローカーのURI"
+        default "mqtt://192.168.1.10:1883"
+
+    config OTA_URL
+        string "新しいファームウェアのURL"
+        default "https://192.168.1.10:8070/sensor.bin"
+
+    config OTA_USE_LOCAL_CERT
+        bool "手元の自己署名証明書（main/ca_cert.pem）で確かめる"
+        default n
+        help
+            n のときは証明書の束（crt bundle）で確かめます。
+            y にする場合は main/ca_cert.pem を置いてからビルドしてください。
+
+endmenu
